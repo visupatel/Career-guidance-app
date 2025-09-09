@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="ic_code" />
+    <drawable name="ic_medical" />
+    <drawable name="ic_design" />
+    <drawable name="ic_data" />
+    <drawable name="ic_teacher" />
+    <drawable name="ic_data_scientist" />
+    <drawable name="ic_software_engineer" />
+    <drawable name="software_engineer" />
+</resources>

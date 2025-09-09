@@ -1,0 +1,50 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    card_view:cardCornerRadius="18dp"
+    card_view:cardElevation="8dp"
+    card_view:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/txtTipTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡 Tip Title"
+            android:textColor="#1E3A8A"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/txtTipDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="This is a description of the tip."
+            android:textColor="#374151"
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="10dp"/>
+
+        <!-- Watch Video Button -->
+        <Button
+            android:id="@+id/btnWatchVideo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎥 Watch Video"
+            android:background="@drawable/btn_selector"
+            android:textColor="#000000"
+            android:padding="10dp"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

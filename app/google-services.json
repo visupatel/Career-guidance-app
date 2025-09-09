@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902776360694",
+    "project_id": "careerguidanceapp-b9abd",
+    "storage_bucket": "careerguidanceapp-b9abd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902776360694:android:85209ba87dfd000d3d66d7",
+        "android_client_info": {
+          "package_name": "com.example.careerguidanceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDihfEhQmwkuRIKADWz3Xr8EQaboC3Gpls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
